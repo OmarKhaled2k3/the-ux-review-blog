@@ -1,0 +1,98 @@
+@media screen and (max-width: 1280px) {
+}
+
+@media screen and (max-width: 1024px) {
+    .navbar .sections ul {
+    display: none;
+  }
+  .fa-bars.menu {
+    display: block;
+  }
+  .navbar .subscribe {
+    display: none;
+  }
+  
+  .article-details span{
+    flex: 0 0 50%;
+  }
+     .article-card-img{
+    width:80%
+  }
+  .author-card{
+    width: calc(50% - 20px);
+  }
+  .about{
+    width: 100%;
+  }
+  .copyrights{
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.links{
+  margin:20px;
+}
+}
+@media screen and (max-width: 992px) {
+  .navbar .sections ul {
+    display: none;
+  }
+  .fa-bars.menu {
+    display: block;
+  }
+  .navbar .subscribe {
+    display: none;
+  }
+    .hero-content{
+    width: 100%;
+  }
+  .hero-img{
+    width: 100%;
+  }
+  .article-cards{
+    width: 100%;
+    margin-inline:20px
+  }
+  .article-card {
+    display: block;
+  }
+     .article-card-img{
+    width:200px
+  }
+  .trending-posts {
+    width: 100%;
+  }
+  .author-card{
+    width: 100%;
+  }
+  .benefits{
+    width: 100%;
+    margin-inline:20px ;
+  }
+  .what-rebels-say{
+      width: 100% ;
+      margin-inline:20px ;
+  }
+  .about{
+    width: 100%;
+  }
+  .newsletter{
+  width: 75% ;
+}
+
+}
+
+@media screen and (max-width: 768px) {
+  .navbar .sections ul {
+    display: none;
+  }
+  .fa-bars.menu {
+    display: block;
+  }
+  .navbar .subscribe {
+    display: none;
+  }
+
+ 
+}
